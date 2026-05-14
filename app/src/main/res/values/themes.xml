@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.UBNote" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_light_onPrimaryContainer</item>
+
+        <item name="colorSecondary">@color/md_theme_light_primary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onPrimary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_light_primaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_light_onPrimaryContainer</item>
+
+        <item name="colorTertiary">@color/md_theme_light_primary</item>
+        <item name="colorOnTertiary">@color/md_theme_light_onPrimary</item>
+
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorOnBackground">@color/md_theme_light_onBackground</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_light_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_light_onSurfaceVariant</item>
+        <item name="colorOutline">@color/md_theme_light_outline</item>
+        <item name="colorError">@color/md_theme_light_error</item>
+        <item name="colorOnError">@color/md_theme_light_onError</item>
+
+        <item name="android:statusBarColor">@color/md_theme_light_background</item>
+        <item name="android:navigationBarColor">@color/md_theme_light_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="materialButtonStyle">@style/Widget.UBNote.Button</item>
+    </style>
+
+    <style name="Widget.UBNote.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/accent_on</item>
+        <item name="cornerRadius">@dimen/radius_sm</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Note type chip style -->
+    <style name="NoteTypeChip" parent="Widget.Material3.Chip.Suggestion">
+        <item name="chipBackgroundColor">@color/light_bg_tertiary</item>
+        <item name="android:textColor">@color/light_text_secondary</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="NoteCardStyle" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">@dimen/radius_md</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="contentPadding">@dimen/spacing_lg</item>
+    </style>
+
+    <style name="AccentButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/accent_on</item>
+        <item name="cornerRadius">@dimen/radius_sm</item>
+    </style>
+
+    <style name="Theme.UBNote.BottomSheet" parent="Theme.Material3.Light.BottomSheetDialog">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_light_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_light_onSurfaceVariant</item>
+        <item name="bottomSheetStyle">@style/BottomSheetModal</item>
+    </style>
+
+    <style name="BottomSheetModal" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="shapeAppearanceOverlay">@style/BottomSheetShapeOverlay</item>
+        <item name="backgroundTint">?attr/colorSurface</item>
+    </style>
+
+    <style name="BottomSheetShapeOverlay">
+        <item name="cornerSizeTopLeft">@dimen/radius_xl</item>
+        <item name="cornerSizeTopRight">@dimen/radius_xl</item>
+    </style>
+</resources>

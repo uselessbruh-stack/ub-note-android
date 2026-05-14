@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UB Note</string>
+    <string name="take_a_note">Take a note…</string>
+    <string name="no_notes_yet">No notes yet</string>
+    <string name="no_notes_desc">Tap + to create your first note</string>
+    <string name="title_hint">Title</string>
+    <string name="content_hint">Write your note…</string>
+    <string name="question_hint">Your question…</string>
+    <string name="item_hint">Item %d</string>
+    <string name="option_hint">Option %d</string>
+    <string name="add_item">Add item</string>
+    <string name="add_option">Add option</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="text">Text</string>
+    <string name="checklist">Checklist</string>
+    <string name="options">Options</string>
+    <string name="add_note">Add Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="welcome_greeting">Welcome, %s, Useless Bruh</string>
+    <string name="good_morning">Good Morning</string>
+    <string name="good_afternoon">Good Afternoon</string>
+    <string name="good_evening">Good Evening</string>
+    <string name="your_notes">Your Notes (%d)</string>
+    <string name="note_created">Note created ✨</string>
+    <string name="note_updated">Note updated ✅</string>
+    <string name="note_deleted">Note deleted 🗑️</string>
+    <string name="delete_confirm">Delete this note?</string>
+    <string name="delete_confirm_msg">This action cannot be undone.</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="create_account">Create Account</string>
+    <string name="email_hint">Email address</string>
+    <string name="name_hint">Full name</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="auth_welcome">Welcome back! Sign in to your notes</string>
+    <string name="auth_welcome_new">Create an account to get started</string>
+    <string name="auth_error_empty">Please fill in all fields</string>
+    <string name="auth_error_mismatch">Passwords do not match</string>
+    <string name="auth_error_short_password">Password must be at least 6 characters</string>
+    <string name="auth_error_invalid_email">Please enter a valid email</string>
+    <string name="auth_failed">Authentication failed</string>
+    <string name="logout">Sign Out</string>
+    <string name="signed_out">Signed out</string>
+</resources>

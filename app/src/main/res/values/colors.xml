@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Accent (Warm Amber) -->
+    <color name="accent">#E8A838</color>
+    <color name="accent_hover">#D4952E</color>
+    <color name="accent_light">#1FE8A838</color>
+    <color name="accent_on">#1D1D1F</color>
+
+    <!-- Light Theme -->
+    <color name="light_bg_primary">#F5F5F7</color>
+    <color name="light_bg_secondary">#FFFFFF</color>
+    <color name="light_bg_tertiary">#EEEEF0</color>
+    <color name="light_bg_card">#FFFFFF</color>
+    <color name="light_bg_input">#F0F0F2</color>
+    <color name="light_text_primary">#1D1D1F</color>
+    <color name="light_text_secondary">#6E6E73</color>
+    <color name="light_text_tertiary">#AEAEB2</color>
+    <color name="light_border">#E0E0E4</color>
+
+    <!-- Dark Theme -->
+    <color name="dark_bg_primary">#0D0D0F</color>
+    <color name="dark_bg_secondary">#1A1A1E</color>
+    <color name="dark_bg_tertiary">#232328</color>
+    <color name="dark_bg_card">#1A1A1E</color>
+    <color name="dark_bg_input">#232328</color>
+    <color name="dark_text_primary">#F5F5F7</color>
+    <color name="dark_text_secondary">#98989D</color>
+    <color name="dark_text_tertiary">#636366</color>
+    <color name="dark_border">#2C2C30</color>
+
+    <!-- Semantic -->
+    <color name="danger">#FF453A</color>
+    <color name="success">#30D158</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Material 3 mappings - Light -->
+    <color name="md_theme_light_primary">#E8A838</color>
+    <color name="md_theme_light_onPrimary">#1D1D1F</color>
+    <color name="md_theme_light_primaryContainer">#FFF0D4</color>
+    <color name="md_theme_light_onPrimaryContainer">#2D1600</color>
+    <color name="md_theme_light_background">#F5F5F7</color>
+    <color name="md_theme_light_onBackground">#1D1D1F</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1D1D1F</color>
+    <color name="md_theme_light_surfaceVariant">#EEEEF0</color>
+    <color name="md_theme_light_onSurfaceVariant">#6E6E73</color>
+    <color name="md_theme_light_outline">#E0E0E4</color>
+    <color name="md_theme_light_error">#FF453A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+
+    <!-- Material 3 mappings - Dark -->
+    <color name="md_theme_dark_primary">#E8A838</color>
+    <color name="md_theme_dark_onPrimary">#1D1D1F</color>
+    <color name="md_theme_dark_primaryContainer">#5C3D00</color>
+    <color name="md_theme_dark_onPrimaryContainer">#FFE0A8</color>
+    <color name="md_theme_dark_background">#0D0D0F</color>
+    <color name="md_theme_dark_onBackground">#F5F5F7</color>
+    <color name="md_theme_dark_surface">#1A1A1E</color>
+    <color name="md_theme_dark_onSurface">#F5F5F7</color>
+    <color name="md_theme_dark_surfaceVariant">#232328</color>
+    <color name="md_theme_dark_onSurfaceVariant">#98989D</color>
+    <color name="md_theme_dark_outline">#2C2C30</color>
+    <color name="md_theme_dark_error">#FF453A</color>
+    <color name="md_theme_dark_onError">#FFFFFF</color>
+</resources>

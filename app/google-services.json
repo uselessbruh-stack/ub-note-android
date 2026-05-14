@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1051828735227",
+    "project_id": "travelguide-dcf56",
+    "storage_bucket": "travelguide-dcf56.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051828735227:android:e7b3d5dab4821149c4b45e",
+        "android_client_info": {
+          "package_name": "com.ubnote.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1051828735227-9dobf0ub3geg7260080o1gadbgpjntl2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_oB9IhVXTioopDtijjjW2WFm-6VABECo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1051828735227-9dobf0ub3geg7260080o1gadbgpjntl2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
