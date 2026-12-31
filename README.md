@@ -6,6 +6,8 @@
 
 A native Android note-taking application with a clean and intuitive user interface.
 
+![UB Notes Android preview](./preview.png)
+
 ## Features
 
 - Create, edit, and delete notes
